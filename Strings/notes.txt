@@ -1,0 +1,10 @@
+TwoPointers:
+1.checkPalindrom
+
+freq, substings 
+TwoPointers + Hashmap
+Sliding Window + Hashmap
+
+1.Longest Substring Without Repeating Characters
+2. Minimum Window Substring
+3. Substring with k distinct Characters

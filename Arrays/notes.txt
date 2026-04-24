@@ -1,0 +1,32 @@
+Problems:-
+
+## Searching:
+1. Linear Searching
+2. Bilinear Searching
+
+3. 69. Sqrt(x)
+4. 33. Search in Rotated Sorted Array
+---
+
+## Sorting:
+1. Bubble Sorting
+
+---
+
+## TwoPointers:
+1.twoSum
+2. 283. Moving zeors
+
+---
+
+## Sliding Window:
+1. 904 Fruits into Baske
+
+---
+
+## PrefixSum
+1. 560. Subarray Sum Equals K
+
+---
+
+## Kadane's Algorithm

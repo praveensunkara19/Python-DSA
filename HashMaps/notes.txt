@@ -1,0 +1,16 @@
+HashMaps:
+
+1. Frequency Map\Counting:
+E:
+169. Majority Element
+
+M:
+347. Top K Frequent Elements
+
+
+
+2.  Prefix sum with Map
+M:
+560. Subarray Sum Equals K
+
+3.  Sliding Window with HashMaps

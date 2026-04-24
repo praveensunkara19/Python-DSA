@@ -1,0 +1,46 @@
+
+Arrays:
+* continuous memory location
+* size is fixed
+
+1. Two Pointers
+
+2.Sliding Window (positive numbers)
+    * fixed Sliding Window
+    * dynamic Sliding Window
+
+3. Prefix -> sub arrays or sub arrays count
+
+->Siding Window fails when negative number comes. so, 
+4. Kadanes Algorithm -> Maximun sub Array problems. if (sum<0): sum = 0
+
+Strings:
+
+Stacks:
+
+1. Monotonic   
+2. Paranthasis -> [(())]{{()}}
+3. Recursive Stack
+    * Recursive Stack doesn't allow use the extra space, like taking another data structure.
+
+
+HashMaps:
+
+1.  Frequency Map\Counting
+2.  Prefix sum with Map
+3.  Sliding Window with HashMaps
+
+
+Recursion (Algorithm):
+
+1. Linear Recursion  O(N)      -> fibonacci
+2. Divide and Conquer   -> BinarySearch(logN), MergeSortO(NlogN)
+3. String Recursion    O(N)    -> string palindrome throug Recursion
+4. Recursion on Stack and LinkedList  -> reversing the Stack, removing the element in the stack without extra space
+
+Linked Lists (Linear Data Sturcutes)
+* For Arrays to remove or add an element it takes O(N) time complexity
+* To handle that LinkedList add,removes do it in O(1)
+
+
+
